@@ -18,8 +18,13 @@ import sys
 
 
 DEFAULT_ROOTS = [r"C:\malei\job", r"C:\malei\stu"]
-DEFAULT_FULL_ROOTS = [r"C:\malei\stu\bubbles", r"C:\malei\stu\antv-next-pro",
-                      r"C:\malei\stu\workflow", r"C:\malei\stu\i18n"]
+DEFAULT_FULL_ROOTS = [
+    r"C:\malei\stu\bubbles",
+    r"C:\malei\stu\antv-next-pro",
+    r"C:\malei\stu\workflow",
+    r"C:\malei\stu\i18n",
+    r"C:\malei\stu\monorepo-web-server-agent",
+]
 LOCKFILES = {"pnpm-lock.yaml", "package-lock.json", "npm-shrinkwrap.json",
              "yarn.lock", "bun.lock", "bun.lockb"}
 FILENAMES = LOCKFILES | {"package.json", "pnpm-workspace.yaml"}
