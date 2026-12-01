@@ -1,0 +1,4 @@
+interface:
+  display_name: "Update Frontend Toolchain"
+  short_description: "升级全局 Vite+ 和 mise 管理的 pnpm，验证后卸载旧版 pnpm"
+  default_prompt: "使用 $update-frontend-toolchain 更新本机的 Vite+ 和 pnpm，并在验证后卸载旧版 pnpm。"
